@@ -423,7 +423,7 @@ async def _run_edit_mode(
     })
 
     # 4. Resolve API key for the session's provider (user key first, env fallback)
-    resolved_model = (model or "").strip() or _PROVIDER_DEFAULTS.get(provider, "claude-sonnet-4-6")
+    resolved_model = (model or "").strip() or _PROVIDER_DEFAULTS.get(provider, "claude-sonnet-4-5-20250929")
     encrypted = getattr(user, _PROVIDER_KEY_FIELD.get(provider, ""), None)
     env_attr = _PROVIDER_KEY_FIELD.get(provider, "").upper()
     api_key = _decrypt_key(encrypted, user) or getattr(settings, env_attr, "")
