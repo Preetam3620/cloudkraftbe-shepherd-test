@@ -40,7 +40,7 @@ _SYSTEM_PROMPT = (
 
 _PROVIDER_DEFAULTS: dict[str, str] = {
     "claude": "claude-sonnet-4-6",
-    "openai": "gpt-4o-mini",
+    "openai": "gpt-6-luna",
     "gemini": "gemini-2.0-flash",
 }
 
